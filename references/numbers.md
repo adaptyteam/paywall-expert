@@ -2,7 +2,7 @@
 
 Unless marked otherwise: Adapty, State of Paywalls 2026 (App Store, Oct 2025–Sep 2026, medians per app, cells with 20+ apps), used under MIT, see ../NOTICE.md. Prices and conversion by region × category × plan are in data/benchmarks.json, read with scripts/pw.py bench.
 
-Years written FY run October to September.
+Years written as FY run October to September.
 
 ## Funnel
 
